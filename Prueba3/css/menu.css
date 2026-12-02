@@ -1,0 +1,472 @@
+*,
+*::before,
+*::after{
+    margin: 0;
+    padding: 0;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    box-sizing: border-box;
+}
+
+
+
+body{
+    background-color: #FAF5F4;;
+}
+
+header{
+    background-color: #19181A;
+    .header-contenedor{
+        display: grid;
+        grid-auto-flow: column;
+        grid-template-columns: minmax(0, 300px) minmax(0, 1fr) auto;
+        grid-template-rows: auto;
+        justify-items: center;
+        width: 100%;
+        padding: 0 30px;
+        height: 100px;
+        max-width: 1560px;
+        margin: 0 auto;
+        justify-content: space-between;
+        >img{
+            width: 100%;
+        }
+    }
+    nav{
+        display: flex;
+        justify-content: center;
+        width: 100%;
+        max-width: 1500px;
+        margin: 0 auto;
+        gap: 15px;
+        .btn-categorias{
+            border: 0;
+            padding: 10px;
+            border-top-left-radius: 5px;
+            border-top-right-radius: 5px;
+            cursor: pointer;
+            background: transparent;
+            color: #FFF8F4;
+            font-size: 18px;
+            transition: background 0.3s ease;
+            &:hover{
+                background: #F16C85;
+            }
+        }
+    }
+}
+
+.header-contenedor .buscador{
+    display: flex;
+    width: 70%;
+    flex-direction: column;
+    justify-content: center;
+    form{
+        display: flex;
+    }
+}
+
+.buscador form{
+    width: 100%;
+    justify-content: center;
+    justify-content: content;
+    input{
+        border: none;
+        border-radius: 30px;
+        border-top-left-radius: 0;
+        border-bottom-left-radius: 0;
+        width: 100%;
+        min-width: 0;
+        padding: 5px 10px;
+        font-size: 18px;
+        &::placeholder{
+            font-size: 18px;
+        }
+        &:focus-visible{
+            outline: 1px solid #F16C85;
+        }
+    }
+    button{
+        border: none;
+        cursor: pointer;
+        border-top-left-radius: 30px;
+        border-bottom-left-radius: 30px;
+        background: white;
+        transition: background-color 0.3s ease;
+        &:hover{
+            background-color: rgb(226, 226, 226);
+        }
+        img{
+            display: block;
+            padding: 5px;
+        }
+    }
+}
+
+.header-right{
+    display: flex;
+    align-items: center;
+    .right{
+        display: flex;
+        gap: 15px;
+    }
+    #iniciar-sesion{
+        display: flex;
+        align-items: center;
+        padding: 5px 10px;
+        font-size: 18px;
+        border: 2px solid #F16C85;
+        transition: background 0.3s ease;
+        &:hover{
+            background: #F16C85;
+        }
+    }
+    #carrito{
+        display: flex;
+        border: 2px solid #F16C85;
+        border-radius: 5px;
+        position: relative;
+        transition: background 0.3s ease;
+        &:hover{
+            background: #F16C85;
+        }
+        #carrito-contador{
+            display: flex;
+            align-content: center;
+            justify-content: center;
+            position: absolute;
+            right: 0;
+            transform: translate(50%, -50%);
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            background-color: #F16C85;
+            p{
+                font-size: 18px;
+                font-weight: 500;
+                cursor: default;
+            }
+        }
+    }
+    button{
+        cursor: pointer;
+        background: transparent;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        img{
+            display: block;
+            padding: 10px;
+        }
+    }
+}
+
+
+
+
+main{
+    margin: 50px 0;
+    .main-contenedor{
+        width: min(100%, 1560px);
+        padding: 0 30px;
+        height: 100%;
+        margin: 0 auto;
+    }
+    #inicio{
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        width: 100%;
+    }
+    #inicio .carrusel-contenedor{
+        overflow: hidden;
+        position: relative;
+        width: 100%;
+        .btn-carrusel{
+            position: absolute;
+            border: 0;
+            top: 50%;
+            transform: translate(0, -50%);
+            cursor: pointer;
+            width: 3.5%;
+            clip-path: circle(50%);
+            background: #cec7d4;
+            z-index: 10;
+            img{
+                display: block;
+                width: 100%;
+            }
+        }
+        #btn-anterior{
+            left: 25px;
+        }
+        #btn-siguiente{
+            right: 25px;
+        }
+    }
+    #inicio .carrusel{
+        display: flex;
+        width: min(100%, 1500px);
+        height: 100%;
+        position: relative;
+        transition: transform 0.5s ease;
+        >img{
+            flex: 0 0 100%;
+            min-width: 0;
+            height: auto;
+        }
+        #btn-verproductos{
+            display: flex;
+            position: absolute;
+            border: none;
+            top: 85%;
+            left: 25%;
+            transform: translate(-35%, -15%);
+            font-size: ;
+            background: #F16C85;
+            border-radius: 30px;
+            padding: 10px 25px;
+            font-weight: bold;
+            cursor: pointer;
+            align-items: center;
+            transition: background 0.3s ease;
+            &:hover{
+                background: #ff98ab;
+            }
+            img{
+                width: 50px;
+                display: block;
+            }
+        }
+    }
+}
+
+
+
+
+main #inicio #productos-destacables{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    flex: 1;
+    a{
+        text-decoration: none;
+        color: #7F2537;
+    }
+    .titulo-carrusel-producto{
+        display: flex;
+        h2{
+            font-size: 30px;
+        }
+        a{
+            display: flex;
+            gap: 5px;
+            align-items: center;
+            margin-left: auto;
+            font-size: 20px;
+            color: #F16C85;
+            font-weight: bold;
+        }
+        a img{
+            width: 20px;
+        }
+    }
+    .carrusel-producto{
+        padding: 2px;
+        overflow: hidden;
+        display: grid;
+        grid-auto-flow: column;
+        grid-auto-columns: 250px;
+        grid-auto-rows: minmax(300px, auto);
+        gap: 30px;
+        overflow-x: auto;
+    }
+    .carrusel-producto .articulo{
+        display: flex;
+        flex-direction: column;
+        border-radius: 10px;
+        overflow: hidden;
+        box-shadow: 0px 0px 3px black;
+    }
+    .articulo >img{
+        display: block;
+        flex-shrink: 0;
+        width: 100%;
+        height: 250px;
+        object-fit: contain;
+    }
+    .articulo .titulo{
+        display: flex;
+        flex-grow: 1;
+        flex-direction: column;
+        padding: 10px;
+    }
+    .titulo .precio-carrito{
+        display: flex;
+        align-items: center;
+        margin-top: auto;
+        p{
+            color: #7F2537;
+            font-weight: bold;
+            font-size: 20px;
+        }
+    }
+    .precio-carrito button{
+        border: 3px solid #ff98ab;
+        border-radius: 10px;
+        padding: 5px;
+        background: transparent;
+        margin-left: auto;
+        cursor: pointer;
+        transition: background 0.2s ease;
+        &:hover{
+            background: #ff98ab;
+            }
+        img{
+            display: block;
+            width: 30px;
+        }
+    }
+}
+
+
+
+
+.categorias{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    h2{
+        font-size: 30px;
+    }
+    h3{
+        position: absolute;
+        z-index: 10;
+        font-size: 30px;
+        top: 75%;
+        left: 10%;
+        transform: translate(50%, -50%);
+        color: white;
+        cursor: pointer;
+    }
+    img{
+        display: block;
+        width: 100%;
+        height: 100%;
+        object-fit: fill;
+    }
+    .carrusel-categorias .categoria-pista{
+        display: flex;
+        gap: 30px;
+        justify-content: space-between;
+    }
+    .categoria-pista .categoria{
+        width: 250px;
+        height: 100px;
+        position: relative;
+        border-radius: 10px;
+        overflow: hidden;
+        transition: 
+        background 0.3s ease,
+        scale 0.3s ease;
+        &:hover{
+            box-shadow: 0px 0px 15px #19181A;
+            scale: 1.1;
+        }
+        button{
+            border: none;
+            width: 100%;
+            cursor: pointer;
+        }
+    }
+}
+
+
+
+
+footer{
+    background: #19181A;
+    h1{
+        font-size: 32px;
+        color: white;
+        align-self: flex-end;
+        span{
+            color: #ff98ab;
+        }
+    }
+    p{
+        color: white;
+    }
+    h2{
+        font-size: 20px;
+        color: white;
+    }
+    a{
+        text-decoration: none;
+        color: white;
+    }
+    .footer-contenedor{
+        width: 100%;
+        max-width: 1500px;
+        margin: 0 auto;
+        cursor: default;
+        display: flex;
+        justify-content: space-between;
+        padding: 15px 0;
+    }
+    .footer-logo{
+        display: grid;
+        grid-template-columns: 100px 225px;
+        grid-template-rows: auto auto;
+        gap: 0 15px;
+        align-items: center;
+        img{
+            grid-row: span 2;
+            width: 100%;
+        }
+    }
+    .footer-nav{
+        display: flex;
+        gap: 100px;
+        .contenedor-enlaces{
+            display: flex;
+            flex-direction: column;
+        }
+    }
+    .contenedor-enlaces{
+        gap: 15px;
+        .enlaces{
+            display: flex;
+            flex-direction: column;
+            line-height: 25px;
+            align-items: flex-start;
+        }
+        .enlaces{
+            :hover{
+                color: #ff98ab;
+            }
+        }
+    }
+    .redes-sociales{
+        display: flex;
+        flex-direction: column;
+        .iconos-redes{
+            display: flex;
+            gap: 10px;
+            img{
+            width: 50px;
+            &:hover{
+                rotate: 10deg;
+            }
+            }
+        }
+    }
+}
+
+
+
+
+@media (max-width: 1600px){
+    #inicio .carrusel-contenedor{
+        width: 100%;
+    }
+}

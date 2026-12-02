@@ -1,0 +1,13 @@
+CATÁLOGO KOBENI — 20 referencias de productos
+
+1. Descomprime el ZIP.
+2. Abre galeria.html en el navegador para ver las referencias y sus fuentes.
+3. Si tienes Python instalado en Windows, abre esta carpeta en VS Code y ejecuta en la terminal:
+   py -m pip install Pillow
+   py descargar.py
+   (Si usas python en lugar de py, reemplaza ambos comandos.)
+4. Las imágenes descargadas correctamente se guardan en img/productos/ como WebP de 500 x 500 píxeles, calidad 85, con fondo blanco y sin recortar ni deformar la imagen original.
+5. Copia img/productos/ a tu proyecto HTML. Puedes volver a abrir la galería para verificar.
+
+IMPORTANTE: Este ZIP contiene enlaces, galería y script, NO las fotos descargadas. El entorno de preparación no pudo acceder directamente a los archivos remotos. El script se validó sintácticamente, pero no se pudo probar la descarga real. Algunas tiendas pueden impedir las descargas. En ese caso usa el enlace de fuente en la galería. No se eliminan marcas de autor ni marcas de muestra.
+Las imágenes pertenecen a sus titulares. Úsalas como referencia de práctica; para publicación o uso comercial, consigue permisos adecuados.

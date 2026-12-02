@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 750 256" role="img" aria-label="Kobeni Store">
+  <title id="title">Kobeni Higashiyama — logo fan art</title>
+  <desc id="desc">Retrato chibi vectorial de Kobeni con cabello oscuro, dos horquillas, coleta lateral, camisa y corbata.</desc>
+  <g stroke="#27232b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <!-- Side ponytail, behind the head -->
+    <path fill="#302a33" d="M175 73C199 55 219 69 220 91c2 22-12 43 2 65-20-3-38-15-43-35-6-17-3-31-4-48Z"/>
+    <path fill="none" stroke="#655363" stroke-width="3" d="M198 79c15 20-5 42 9 62"/>
+    <path fill="#b54c55" d="m177 77 12-5 5 12-13 6Z"/>
+    <!-- Silhouette of hair -->
+    <path fill="#302a33" d="M48 132C37 103 43 68 62 48c18-21 44-29 67-27 40-3 78 24 85 63 5 27-2 53-19 72l-24 16H72Z"/>
+    <!-- Shoulders and suit -->
+    <path fill="#30303b" d="M42 231c3-25 15-42 39-49l27-9h40l27 9c24 7 36 24 39 49-47 20-125 20-172 0Z"/>
+    <path fill="#fff9ef" d="m98 177 30 13 30-13 18 12-28 53h-40l-28-53Z"/>
+    <path fill="#f3c7af" d="M110 151h36v29l-18 12-18-12Z"/>
+    <path fill="#30303b" stroke-width="3" d="m128 194-9 8 5 9-8 32h24l-8-32 5-9Z"/>
+    <path fill="#fff9ef" stroke-width="3.5" d="m106 176 22 16-15 16-17-23Zm44 0-22 16 15 16 17-23Z"/>
+    <!-- Ears and face -->
+    <path fill="#f5cbb4" d="M62 115c-14-10-22 0-18 14 3 10 10 15 21 15m129-29c14-10 22 0 18 14-3 10-10 15-21 15"/>
+    <path fill="#ffdfc9" d="M62 91c1-35 28-55 66-55s65 20 66 55v37c0 32-28 57-66 57s-66-25-66-57Z"/>
+    <!-- Characteristic sweeping fringe -->
+    <path fill="#302a33" d="M52 111C38 70 62 35 95 26c42-13 85 4 103 36 11 19 13 37 1 58l-9-23c-15-8-28-20-36-35-10 20-26 32-47 40l9-21c-15 16-32 26-51 32l-2 18Z"/>
+    <path fill="none" stroke="#655363" stroke-width="3" d="M63 80c10-21 29-35 51-39m28 0c23 5 40 19 49 37"/>
+    <!-- Two signature hairpins -->
+    <path stroke="#f4a4a7" stroke-width="5.5" d="m166 72 14-7m-9 16 14-7"/>
+    <!-- Nervous eyebrows -->
+    <path fill="none" stroke-width="3.5" d="M82 115q12 1 20-7m52 0q8 8 20 7"/>
+    <!-- Eyes -->
+    <path fill="#fffdf7" stroke-width="3.5" d="M78 128q13-13 28 0-2 14-13 14t-15-14Zm72 0q15-13 28 0-4 14-15 14t-13-14Z"/>
+    <ellipse fill="#765043" stroke="none" cx="94" cy="130" rx="6" ry="9"/>
+    <ellipse fill="#765043" stroke="none" cx="162" cy="130" rx="6" ry="9"/>
+    <g fill="#fff" stroke="none"><circle cx="92" cy="127" r="2.5"/><circle cx="160" cy="127" r="2.5"/></g>
+    <!-- Blush and small facial moles -->
+    <g stroke="none" fill="#eaa296"><ellipse cx="80" cy="149" rx="10" ry="4"/><ellipse cx="176" cy="149" rx="10" ry="4"/></g>
+    <g fill="#77564d" stroke="none"><circle cx="105" cy="151" r="1.6"/><circle cx="153" cy="151" r="1.6"/><circle cx="117" cy="164" r="1.5"/><circle cx="139" cy="164" r="1.5"/></g>
+    <path fill="none" stroke-width="2.8" d="m128 142-2 5m-7 15q9-8 18 0"/>
+    <!-- Sweat drop -->
+    <path fill="#e4f5ff" stroke-width="2" d="M186 118c-3 6-6 10-6 14a5 5 0 0 0 10 0c0-4-2-8-4-14Z"/>
+  </g>
+<g font-family="Arial, sans-serif" font-weight="800"><text x="268" y="143" font-size="92" fill="#fff8f3" stroke="#28232b" stroke-width="12" paint-order="stroke">KOBENI</text><text x="273" y="202" font-size="43" letter-spacing="8" fill="#ef7188" stroke="#28232b" stroke-width="5" paint-order="stroke">STORE</text></g></svg>
